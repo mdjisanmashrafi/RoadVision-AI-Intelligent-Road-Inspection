@@ -1,0 +1,8 @@
+ultralytics
+sahi
+opencv-python
+numpy
+pandas
+matplotlib
+Pillow
+PyYAML
